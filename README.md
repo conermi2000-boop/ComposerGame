@@ -1,5 +1,7 @@
 # Amadeus DAW — восстановленная копия
 
+**Опубликованная версия:** https://conermi2000-boop.github.io/ComposerGame/
+
 Копия сайта `https://glebpamirov.github.io/ComposerGame/` со слегка обновлённым оформлением.
 Вся логика, механики, ноты и звуки — как на оригинальном сайте.
 
